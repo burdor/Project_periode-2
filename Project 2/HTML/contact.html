@@ -4,7 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact</title>
-     <link href="css/style.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <script src="java/script.js"></script>
 </head>
 <body>
     <nav class="navigation">
@@ -13,33 +14,35 @@
         <a class="navclass" href="contact.html">Contact </a>
         <a class="navclass" href="overmij.html">Over mij</a>
         <a class="navclass" href="openingstijden.html">Openingstijden</a>
+        <button onclick="theme()" class="colortoggle" >Dark Mode</button> 
+
     </nav>
     <main>
     
-    <section class="header">
-        <h1>Neem contact op</h1>
-        <p>Vul het formulier in om een vraag of opmerking door te geven.
-        </p>
-    </section>
-    <section>
-        <form class="contact" action="mailto:9027876@student.zadkine.nl" method="post" enctype="text/plain">
-            <fieldset>
-                <legend id="legend">Contact</legend>
-            <label for="naam">Naam:</label>
-            <input type="text" id="naam" name="naam" required placeholder="verplicht veld">
-            <br>
-            <label for="email">E-mailadres:</label>
-            <input type="email" id="email" name="email" required placeholder="verplicht veld">
-            <br>
-            <label for="bericht">Bericht:</label>
-            <textarea id="bericht" name="bericht" required placeholder="verplicht veld" ></textarea>
-            <br>
-            <input type="submit" name="verzend">
-            </fieldset>
-        </form>
-    </section>
+        <section class="textcontact">
+            <h1>Neem contact op</h1>
+            <p>Vul het formulier in om een vraag of opmerking door te geven.
+            </p>
+        </section>
+        <section>
+            <form class="contact" action="mailto:9027876@student.zadkine.nl" method="post" enctype="text/plain">
+                <fieldset>
+                    <legend id="legend">Contact</legend>
+                <label for="naam">Naam:</label>
+                <input type="text" id="naam" name="naam" required placeholder="verplicht veld">
+                <br>
+                <label for="email">E-mailadres:</label>
+                <input type="email" id="email" name="email" required placeholder="verplicht veld">
+                <br>
+                <label for="bericht">Bericht:</label>
+                <textarea id="bericht" name="bericht" required placeholder="verplicht veld"></textarea>
+                <br>
+                <input type="submit" name="verzend">
+                </fieldset>
+            </form>
+        </section>
     </main>
-     <footer>
+    <footer>
      <section>
         <div class="footer-left">
             <p><a href="contact.html">Contact</a></p>
@@ -49,7 +52,7 @@
             </div>
         </div>
      </section>
-    </footer>  
-<script src="java/script.js"></script>
+    </footer>   
+
 </body>
 </html>
