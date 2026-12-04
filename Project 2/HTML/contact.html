@@ -5,7 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact</title>
     <link href="css/style.css" rel="stylesheet">
-    <script src="java/script.js"></script>
 </head>
 <body>
     <nav class="navigation">
@@ -15,7 +14,18 @@
         <a class="navclass" href="overmij.html">Over mij</a>
         <a class="navclass" href="openingstijden.html">Openingstijden</a>
         <button onclick="theme()" class="colortoggle" >Dark Mode</button> 
-
+        <div class="dropdown">  
+            <button type="button" class="dropdown-button" aria-expanded="false" aria-label="Open navigation menu"> MENU
+                <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+                <a class="dropdownlink" href="hoofdpagina.html">Home</a>
+                <a class="dropdownlink" href="contact.html">Contact </a>
+                <a class="dropdownlink" href="overmij.html">Over mij</a>
+                <a class="dropdownlink" href="openingstijden.html">Openingstijden</a>
+                <button onclick="theme()" class="dropdowncolortoggle" >Dark Mode</button>
+            </div>
+        </div>
     </nav>
     <main>
     
@@ -53,6 +63,6 @@
         </div>
      </section>
     </footer>   
-
+<script src="javascript/javascript.js"></script>
 </body>
 </html>

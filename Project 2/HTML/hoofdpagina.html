@@ -5,17 +5,30 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hoofdpagina</title>
     <link href="css/style.css" rel="stylesheet">
-    <script src="java/script.js"></script>
 </head>
 <body>
     <nav class="navigation">
+
         <img src="img/img.jpg" class="logo" alt="Logo"> 
         <a class="navclass" href="hoofdpagina.html">Home</a>
         <a class="navclass" href="contact.html">Contact </a>
         <a class="navclass" href="overmij.html">Over mij</a>
         <a class="navclass" href="openingstijden.html">Openingstijden</a>
-        <button onclick="theme()" class="colortoggle" >Dark Mode</button> 
+        <button onclick="theme()" class="colortoggle" >Dark Mode</button>
+        <div class="dropdown">  
+            <button type="button" class="dropdown-button" aria-expanded="false" aria-label="Open navigation menu"> MENU
+                <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+                <a class="dropdownlink" href="hoofdpagina.html">Home</a>
+                <a class="dropdownlink" href="contact.html">Contact </a>
+                <a class="dropdownlink" href="overmij.html">Over mij</a>
+                <a class="dropdownlink" href="openingstijden.html">Openingstijden</a>
+                <button onclick="theme()" class="dropdowncolortoggle" >Dark Mode</button>
+            </div>
+        </div>  
     </nav>
+        
     <main>
         <section class="main">
             <section class="lefttext">
@@ -49,10 +62,19 @@
                      <p>Lees meer over mijn vaardigheden en wat ik kan bijdragen op <a href="overmij.html">deze pagina</a>.
                 </p>
             </item>
-        </container>
-    </main>
 
-    
+        </container>
+        <div class="countdown">
+            <p id="countdowntext">test</p>
+            <div class="time">
+                <span class="weeks"></span>
+                <span class="days"></span>
+                <span class="hours"></span>
+                <span class="minutes"></span>
+                <span class="seconds"></span>
+            </div>
+        </div>
+    </main>
     <footer>
      <section>
         <div class="footer-left">
@@ -64,5 +86,7 @@
         </div>
      </section>
     </footer>   
+    <script src="javascript/javascript.js"></script>
+    <script src="javascript/hoofdpagina.js"></script>
 </body>
 </html>
