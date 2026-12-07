@@ -23,17 +23,17 @@ setInterval(countdown, 1000);
 const greetingtoday = new Date();
 const greeting = greetingtoday.getHours();
 function greet() {
-    if (greeting >= 0 && greeting < 6){
+    if (greeting >= 0 && greeting <= 6){
         console.log("0-6 O'Clock");
         document.getElementById("countdowntext").textContent = "Goedenacht, Deadline Verstrijkt Over:";
-    } if (greeting >= 6 && greeting < 12){
+    } if (greeting >= 6 && greeting <= 12){
         console.log("6-12 O'Clock");
         document.getElementById("countdowntext").textContent = "Goedemorgen, Deadline Verstrijkt Over:";
-    } if(greeting >= 12 && greeting < 18){
+    } if(greeting >= 12 && greeting <= 18){
         console.log("12-18 O'Clock");
         document.getElementById("countdowntext").textContent = "Goedemiddag, Deadline Verstrijkt Over:";
-    } if (greeting >=18 && greeting < 24){
+    } if (greeting >=18 && greeting <= 24){
         console.log("18-24 O'Clock");
         document.getElementById("countdowntext").textContent = "Goedenavond, Deadline Verstrijkt Over:";
-    }}
+    }}  
 greet();
