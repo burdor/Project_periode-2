@@ -1,13 +1,11 @@
 :root {
-    --background: rgba(218, 225, 234, 1);
     --navbackground: rgba(218, 225, 234, 0.8);
+    --navhamburgerbackground: rgba(218, 225, 234, 1);
     --primarytext: rgba(0, 0, 0, 1);
     --secondarytext: rgba(71, 85, 105, 1);
     --accentblue: rgba(2, 132, 199, 1);
     --accentorange: rgba(194, 65, 12, 1);
-    --lightcard: rgba(255, 255, 255, 0.9);
     --blocks: rgba(210, 221, 233, 1);
-    --successgreen: rgba(4, 120, 87, 1);
     --border: rgba(181, 195, 211, 0.9);
     --containerimageborder: rgba(148, 163, 184, 0.9);
     --mainborder: rgba(148, 163, 184, 0.9);
@@ -16,13 +14,12 @@
     --darkmode: rgba(15, 23, 42, 1);
     --darkmodetext: rgba(248, 250, 252, 1);
     --dark-navbackground: rgba(30, 41, 59, 0.8);
+    --dark-navhamburgerbackground: rgba(30, 41, 59, 1);
     --dark-primarytext: rgba(248, 250, 252, 1);
     --dark-secondarytext: rgba(203, 213, 225, 1);
     --dark-accentblue: rgba(56, 189, 248, 1);
     --dark-accentorange: rgba(251, 146, 60, 1);
-    --dark-lightcard: rgba(51, 65, 85, 0.95);
     --dark-blocks: rgba(51, 65, 85, 1);
-    --dark-successgreen: rgba(74, 222, 128, 1);
     --dark-border: rgba(100, 116, 139, 1);
     --dark-containerimageborder: rgba(100, 116, 139, 1);
     --dark-mainborder: rgba(100, 116, 139, 1);
@@ -56,19 +53,29 @@ body {
         visibility: hidden;
         overflow: hidden;
         position: absolute;
-        }.dropdown-button, .dropdown-content, .dropdowncolortoggle {
-                font-size: 15px;
+            .dropdown-content{
                 width: auto;
-                height: 70px;
-                border-radius: 12px;
-                color: var(--accentblue);
-                background: var(--navbackground);
-                border: 1px solid var(--border);
-                &:hover {
+                height: auto;
+            }
+        }.dropdown-button, .dropdown-content, .dropdowncolortoggle {
+        
+            font-size: 15px;
+            width: auto;
+            height: 70px;
+            border-radius: 12px;
+            color: var(--accentblue);
+            background: var(--navbackground);
+            border: 1px solid var(--border);
+            .dropdowncolortoggle{
+                background: var(--navhamburgerbackground);
+                }
+            &:hover {
                     color: var(--accentorange);
                 }
-            .dropdownlink{
+            .dropdownlink {
+                
                 font-size: 15px;
+                background: var(--navhamburgerbackground);
                 color: var(--accentblue);
                 &:hover {
                     color: var(--accentorange);
@@ -308,7 +315,7 @@ body {
                 background-color: var(--darkmode);
     nav, .navigation,.dropdownlink, .dropdown-button, .dropdown-content, .dropdowncolortoggle {
         border-color: var(--dark-border);
-        background: var(--dark-navbackground);
+        background: var(--dark-navhamburgerbackground);
         color: var(--darkmodetext);
             &:hover {
             color: var(--dark-accentorange);
@@ -316,6 +323,9 @@ body {
         a {
             border-color: var(--dark-border);
             color: var(--dark-accentblue);
+        }
+        .dropdownlink, .dropdowncolortoggle{
+            background: var(--dark-navhamburgerbackground);
         }}
     .colortoggle, .navclass {
         border-color: var(--dark-border);
